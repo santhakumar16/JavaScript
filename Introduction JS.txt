@@ -1,0 +1,288 @@
+1.JavaScript:
+    Javascript is a programming language used to make websites interactive and dynamic.
+    It runs mainly in web browsers to control things like buttons,forms,animations and content updates without reloading page.
+
+
+2.Key Characteristics:
+    Dynamic typing - Variables can hold values of any type
+    Prototype-based - Uses prototypes instead of classes for inheritance
+    First-class functions - Functions can be assigned to variables, passed as arguments, etc.
+    Single-threaded - Uses event loop and asynchronous callbacks.
+
+3.History:
+    Javascript was created by Brendan Eich in 1995.
+    orginally called livescript,later rernamed javascript.
+    The official standard name is ECMAScript.
+
+4.Where JavaScript is Used:
+    Web development
+    Mobile apps 
+    Games
+    Backend servers 
+    Desktop applications.
+
+5. Including JavaScript in HTML:
+    1.Internal Scripting
+        1.inside head tag
+        2.inside body tag
+
+    2.External Scripting
+
+6.Displaying Output in JavaScript (with Examples):
+    1.Using alert() — Popup Box
+    2.Using innerHTML — Display on Webpage
+    3.Using document.write() — Direct to Page
+    4.Using console.log() — Browser Console
+
+7.JavaScript Data Types:
+    A JavaScript data type tells what kind of value a variable is storing.
+    
+    1.Primitive Data Types:
+        Primitive data types are basic data types in JavaScript that store a single value.
+	    1.number - whole numbers, decimals, positive, negative
+	    2.string - collection of characters
+	    3.null - empty value
+	    4.undefined - variable not initialized
+	    5.bigint - very large numbers
+	    6.boolean - true/false
+
+    2.Non-Primitive Data Types
+        Non-primitive (reference) types can store multiple values and are more complex than single-value types.
+        1.Array - collection of values in []
+            Array is a collectin of values stored in a single variable,written inside square brackets[].
+        2.Object - collection of key-value pairs
+            An object is a collection of key–value pairs, written inside curly brackets {}.
+8. Variables in JavaScript:
+    It is a container used to store the value.
+
+    Types of Keyword:
+        1.var - Global Scope/Global Variable:
+             If a variable is created outside the function.
+        2.let - Local Scope/Local Variable:
+            If a variable is created inside the function.
+        3.const - constant (unchangeable values)
+
+9.Scope in JavaScript:
+    Global Scope:
+        Definition: Variable declared outside any function.
+    Function Scope:
+        Definition: Variable declared inside a function.
+    Block Scope:
+        Definition: Variable declared inside { } using let or const.
+     Lexical Scope:
+        Inner functions can use variables from their outer functions.
+    
+10.Type Coercion in JavaScript:
+    Type coercion means JavaScript automatically converts one data type into another when needed.
+
+    Tpoes of type coercion:
+        1.Implicit coercion (Automatic):
+            string
+            numeric
+            boolean
+        2.Explicit coercion (manual)
+            To string
+            To numeric
+            To boolean
+11.JavaScript Operators:
+    1. Unary Operators
+    2. Arithmetic Operators
+    3.Assignment Operator
+    4.Comparison Operators
+    5. Logical Operators
+    6.Bitwise Operators  ( don't Understand )
+    7.Ternary Operator
+
+12. Conditional Statements:
+    Conditional statements are used to make decisions in JavaScript.
+    1. if Statement:
+        Runs code only if condition is true.
+    2. if-else Statement:
+        If block will get executed whether the condition is true and else block will get executed whether the condition is false.
+    3. if-else if Statement:
+        Used for multiple conditions.
+    4.nested if Statement:
+        Nested if means an if statement inside another if statement.
+    5. Switch Statement:
+        Used when checking one variable against many values.
+
+13.Loop Statement:
+    It is a block of code which will be executed repeatedly until the condition becomes false.
+
+    Types of loop:
+        1.for loop
+        2.while loop
+        3.do while loop
+        
+    Jump Statement:
+        1.break
+        2.continue
+        
+14.Dialogue Boxes:
+    Dialogue boxes are used to get input from the user.
+
+    Types of dialogue boxes:
+        1.Alert box
+        2.Confirm box
+        3.Prompt box
+
+        Alert Box:
+            show a simple message to the user.
+
+        Confirm Box:
+            confirm() shows a popup with OK and Cancel buttons.
+
+        Prompt Box:
+            prompt() is used to take input from the user.
+
+15. Functions in JavaScript:
+        A function is a reusable block of code that performs a specific task.
+
+        Types of Functions:
+            1.Normal Function	      
+            2.Function Expression	    
+            3.Arrow Function	       
+            4.Function with return	
+            5.Anonymous Function      
+            6.Recursion
+            7.Default Parameters (ES6)
+            8.Rest Parameters (...args)
+            9.Callback Functions
+
+16.Closures in JavaScript:
+    A closure is when an inner function remembers and uses variables from its outer function, even after the outer function has finished running.
+
+    Types of Closures:
+        1. Basic Closure Example
+        2. Closure for Data Privacy
+        3. Closures Inside Loops
+        4. Practical Use: Function Generator
+
+17.Callbacks in JavaScript:
+    A callback function is a function that is passed as an argument to another function and is executed later.
+    Types of Callback:
+        1. Understanding Callbacks
+        2. Callback Hell (Pyramid of Doom)
+        3. Error-First Callbacks
+
+18.Objects in JavaScript:
+    An object is a collection of key–value pairs used to store related data.
+        1.Object Literal (Most Common)
+        2. Using new Object()
+        3.Constructor Function
+
+        Important Object Methods:
+            1.Object.keys()
+                Return an array all property name.
+            2. Object.values()
+                Returns an array of all values.
+            3.Object.assign()
+                object.assidn() is used to copy properties one or more object to another object.
+            4.object.entries()
+                Return both [key,value] pairs as an array of arrays.
+            5. Object.hasOwnProperty()
+                Checks if a property exists in the object (not prototype).
+            6. Object.freeze()
+                Object.freeze() is used to make an object completely immutable(unchangeable).
+            7.delete Operator
+                delete Operator is used to remove a property from an object
+
+        Modern Object Features (ES6+):
+            1.Object Property Shorthand
+            2. Computed Property Names
+            3.Spread Operator for Cloning
+
+19.Arrays in JavaScript:
+    An array is a collection of values stored in a single variable.
+    1.Array Creation in JavaScript:
+
+        Methods                 Usage
+        
+        []                  Create array directly using square brackets
+        new Array           create array using Constructor function
+        Array.of            create array from given values 
+        Array.from          create array from another data source (like string or object)
+        fill()              create array with default / repeated  values
+    2. Array Methods:
+        Array method are built-in  function used to perform operations on array.
+
+            Common Method:
+                1.push() Adds an element to the end of the array
+                2.pop() Remove the last element.
+                3.unshift() Adds an element to the begining
+                4.shift() Remove the first element.
+                5.Length Used to find the number of element in an array
+                6.indexOf() Finds index of a value (start -> end)
+                7.lastIndexOf() Finds index of a value (end -> start) 
+                8.includes() Check if a value exists
+                9.splice() Use to add , remove or replace element in an array.
+                10.slice() Used to extract position of an array without changing the original array.
+                11.join() Convert array into string
+
+            Advanced Method:
+                1.map() Used to create a new array by transforming each element.
+                2.filter() Used to select an element that satisfy a condition.
+                3.find() Returns the first element that satisfies condition.
+                4.findIndex() Returns the index first element that matches the condition.
+                5.ForEach() Used to loop through array elements.
+                6.reduce() Used to combine all array values to a single value.
+                7.concat() Used to merge two or more arrays.
+                8.Spread Operator Spread operator is used to expand elements of an array.
+    3.Looping Through Arrays in JavaScript:
+        Looping through arrays means each element of the array one by one using loops.
+            Ways of loop through:
+                1.for loop
+                2.for ...of loop    Used to get values directly
+                3.for ... in loop   Used to get indexs
+                4.ForEach loop      
+
+    4.Array of Objects in JavaScript:
+        Array of object means multiple objects stored inside an array.
+    
+20.String in JavaScript:
+        A string is a sequence f character enclosed in single quotes(' '), double quotes (" "), or backticks(` `).
+        string are immutable , once created ,they cannot be changed.
+        Used to store and manipulate the text data.
+
+            1.String Creation:
+                Using double quotes
+                Using single quotes
+                Using backticks quotes
+                Using string Constructor
+            2.Common String Methods in JavaScript:
+                1.Length    Returns the number of characters in a string.
+                2.charAt()  Returns the character at a specific index
+                3.charCodeAt()  Returns ASCII (Unicode) value of a charcter at a  given index.
+                4.indexOf()   Return the position of the first occurances of a string.
+                5.lastIndexOf()  Return the position of the last occurances of a string.
+                6.substring()
+                7.slice()
+                8.replace()  
+                9.split()   convert strings into an array based on separator.
+                10.toLowerCase() All character to convert lowerCase.
+                11.toUpperCase() All charcter to cnvert upperCase.
+                12.trim() Removes extra whitespace from the begining and end of a string.
+            3.Template Literals (ES6):
+                A way to create string using backticks(``) and insert using variable {}.
+            4.Search Method:
+                1.Search()  Used to find the position of a word or pattern in a string.
+                2.match()   Return matched values
+                3.matchAll()    Return all matches with details.
+            5.String Comparison     Means checkimg whether two string are equal.
+            6.Converting Strings   Changing a string into another data type (like number , boolean ) 
+
+    21. Classes in JavaScript:
+        A class is a template (bluePrint) Used to create object with properties and methods.
+            Important:
+                class   Create Object
+                Constructor     Initialize Object
+                this            Refer to current object
+                method          function inside class
+
+        1.Inheritance:
+            Inheritance allows a class  to use properties and methods of another class.
+
+            Important :
+                extends        Inherit parents class
+                super()        call parents Constructor
+                this           current object
